@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\newpostpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\newpostpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\services\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\services\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\postdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\postdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\newpostpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\newpostpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\postdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\postdetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\models\\postmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\models\\postmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\models\\commentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\models\\commentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|c:\\users\\solut\\onedrive\\documents\\sher\\socialfeedapp\\socialfeedapp\\socialfeedapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5EBFBF46-09AE-415E-BAC5-D7851D06017D}|SocialFeedApp\\SocialFeedApp.csproj|solutionrelative:socialfeedapp\\socialfeedapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewPostPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\NewPostPage.xaml.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\NewPostPage.xaml.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\NewPostPage.xaml.cs",
+              "RelativeToolTip": "SocialFeedApp\\NewPostPage.xaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv1UAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:25:25.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NewPostPage.xaml",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\NewPostPage.xaml",
+              "RelativeDocumentMoniker": "SocialFeedApp\\NewPostPage.xaml",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\NewPostPage.xaml",
+              "RelativeToolTip": "SocialFeedApp\\NewPostPage.xaml",
+              "ViewState": "AgIAAEsAAAAAAAAAAADwv1wAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T13:20:59.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\App.xaml.cs",
+              "RelativeToolTip": "SocialFeedApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:22:30.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PostDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\PostDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\PostDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\PostDetailPage.xaml.cs",
+              "RelativeToolTip": "SocialFeedApp\\PostDetailPage.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwv0oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:20:36.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PostDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\PostDetailPage.xaml",
+              "RelativeDocumentMoniker": "SocialFeedApp\\PostDetailPage.xaml",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\PostDetailPage.xaml",
+              "RelativeToolTip": "SocialFeedApp\\PostDetailPage.xaml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAIEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T13:20:24.741Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Services\\AppState.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\Services\\AppState.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Services\\AppState.cs",
+              "RelativeToolTip": "SocialFeedApp\\Services\\AppState.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwvysAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:20:08.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "SocialFeedApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\MainPage.xaml",
+              "RelativeToolTip": "SocialFeedApp\\MainPage.xaml",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAuwLsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T13:22:43.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "SocialFeedApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:21:19.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostModel.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Models\\PostModel.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\Models\\PostModel.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Models\\PostModel.cs",
+              "RelativeToolTip": "SocialFeedApp\\Models\\PostModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:19:53.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CommentModel.cs",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Models\\CommentModel.cs",
+              "RelativeDocumentMoniker": "SocialFeedApp\\Models\\CommentModel.cs",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\Models\\CommentModel.cs",
+              "RelativeToolTip": "SocialFeedApp\\Models\\CommentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T13:19:41.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SocialFeedApp.csproj",
+              "DocumentMoniker": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\SocialFeedApp.csproj",
+              "RelativeDocumentMoniker": "SocialFeedApp\\SocialFeedApp.csproj",
+              "ToolTip": "C:\\Users\\solut\\OneDrive\\Documents\\Sher\\SocialFeedApp\\SocialFeedApp\\SocialFeedApp.csproj",
+              "RelativeToolTip": "SocialFeedApp\\SocialFeedApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-20T13:06:28.75Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

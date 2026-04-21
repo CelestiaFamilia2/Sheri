@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SocialFeedApp.MainPage"
+             Title="Social Feed"
+             BackgroundColor="{AppThemeBinding Light=#F3F4F6, Dark=#111827}">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <!-- Header -->
+        <Grid Padding="20,20,20,18"
+              BackgroundColor="#4F46E5"
+              ColumnDefinitions="*,Auto">
+            <VerticalStackLayout Spacing="2">
+                <Label Text="Social Feed"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="White"/>
+                <Label Text="See updates, share posts, and connect"
+                       FontSize="13"
+                       TextColor="#E0E7FF"/>
+            </VerticalStackLayout>
+
+            <Button Grid.Column="1"
+                    Text="+ New Post"
+                    Clicked="OnNewPostClicked"
+                    BackgroundColor="White"
+                    TextColor="#4F46E5"
+                    CornerRadius="22"
+                    Padding="18,10"
+                    FontAttributes="Bold"
+                    VerticalOptions="Center"/>
+        </Grid>
+
+        <!-- Filter Buttons -->
+        <Grid Grid.Row="1"
+              Padding="15,10"
+              ColumnDefinitions="Auto,Auto,Auto,*"
+              BackgroundColor="{AppThemeBinding Light=#F3F4F6, Dark=#111827}">
+            <Button x:Name="AllFilterButton"
+                    Text="All"
+                    Clicked="OnAllFilterClicked"
+                    BackgroundColor="#4F46E5"
+                    TextColor="White"
+                    CornerRadius="18"
+                    Padding="14,8"/>
+
+            <Button x:Name="PublicFilterButton"
+                    Grid.Column="1"
+                    Margin="8,0,0,0"
+                    Text="Public"
+                    Clicked="OnPublicFilterClicked"
+                    BackgroundColor="White"
+                    TextColor="#374151"
+                    CornerRadius="18"
+                    Padding="14,8"/>
+
+            <Button x:Name="PrivateFilterButton"
+                    Grid.Column="2"
+                    Margin="8,0,0,0"
+                    Text="Private"
+                    Clicked="OnPrivateFilterClicked"
+                    BackgroundColor="White"
+                    TextColor="#374151"
+                    CornerRadius="18"
+                    Padding="14,8"/>
+        </Grid>
+
+        <!-- Feed -->
+        <CollectionView Grid.Row="2"
+                        x:Name="PostsCollectionView"
+                        Margin="15,0,15,15"
+                        SelectionMode="None">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="0,0,0,14"
+                           Padding="0"
+                           CornerRadius="22"
+                           HasShadow="True"
+                           BackgroundColor="{AppThemeBinding Light=White, Dark=#1F2937}">
+
+                        <VerticalStackLayout Spacing="0">
+
+                            <!-- Top Area -->
+                            <Grid Padding="14"
+                                  ColumnDefinitions="Auto,*,Auto"
+                                  RowDefinitions="Auto,Auto">
+
+                                <Frame WidthRequest="48"
+                                       HeightRequest="48"
+                                       Padding="0"
+                                       CornerRadius="24"
+                                       IsClippedToBounds="True"
+                                       BackgroundColor="#E5E7EB"
+                                       HasShadow="False"
+                                       VerticalOptions="Start">
+                                    <Image Source="{Binding UserProfileImage}"
+                                           Aspect="AspectFill"/>
+                                </Frame>
+
+                                <VerticalStackLayout Grid.Column="1"
+                                                     Margin="12,0,0,0"
+                                                     Spacing="2">
+                                    <Label Text="{Binding UserName}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                                    <Label Text="{Binding CreatedAt, StringFormat='{0:MMM dd, yyyy hh:mm tt}'}"
+                                           FontSize="11"
+                                           TextColor="{AppThemeBinding Light=#6B7280, Dark=#D1D5DB}"/>
+                                </VerticalStackLayout>
+
+                                <Frame Grid.Column="2"
+                                       BackgroundColor="#EEF2FF"
+                                       Padding="10,4"
+                                       CornerRadius="12"
+                                       HasShadow="False"
+                                       VerticalOptions="Start">
+                                    <Label Text="{Binding VisibilityText}"
+                                           FontSize="11"
+                                           TextColor="#4338CA"/>
+                                </Frame>
+
+                                <Label Grid.Row="1"
+                                       Grid.Column="1"
+                                       Grid.ColumnSpan="2"
+                                       Margin="0,12,0,0"
+                                       Text="{Binding Title}"
+                                       FontSize="20"
+                                       FontAttributes="Bold"
+                                       TextColor="{AppThemeBinding Light=#1F2937, Dark=White}"/>
+                            </Grid>
+
+                            <!-- Content -->
+                            <VerticalStackLayout Padding="14,0,14,14"
+                                                 Spacing="12">
+                                <Label Text="{Binding Content}"
+                                       FontSize="14"
+                                       TextColor="{AppThemeBinding Light=#374151, Dark=#E5E7EB}"
+                                       LineBreakMode="WordWrap"
+                                       MaxLines="4"/>
+
+                                <Image Source="{Binding ImageUrl}"
+                                       HeightRequest="180"
+                                       Aspect="AspectFill" />
+
+                                <!-- Actions -->
+                                <Grid ColumnDefinitions="Auto,Auto,*,Auto"
+                                      VerticalOptions="Center">
+                                    <Button Text="Like"
+                                            Clicked="OnLikeClicked"
+                                            CommandParameter="{Binding .}"
+                                            BackgroundColor="#EEF2FF"
+                                            TextColor="#4338CA"
+                                            CornerRadius="16"
+                                            Padding="14,8"/>
+
+                                    <Label Grid.Column="1"
+                                           Margin="8,0,0,0"
+                                           Text="{Binding LikeCount, StringFormat='{0} likes'}"
+                                           VerticalOptions="Center"
+                                           FontSize="13"
+                                           TextColor="{AppThemeBinding Light=#6B7280, Dark=#D1D5DB}"/>
+
+                                    <Label Grid.Column="2"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"
+                                           Text="{Binding CommentCount, StringFormat='{0} comments'}"
+                                           FontSize="13"
+                                           TextColor="{AppThemeBinding Light=#6B7280, Dark=#D1D5DB}"/>
+
+                                    <Button Grid.Column="3"
+                                            Text="View"
+                                            Clicked="OnViewPostClicked"
+                                            CommandParameter="{Binding .}"
+                                            BackgroundColor="#4F46E5"
+                                            TextColor="White"
+                                            CornerRadius="16"
+                                            Padding="16,8"/>
+                                </Grid>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

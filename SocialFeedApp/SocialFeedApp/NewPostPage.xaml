@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SocialFeedApp.NewPostPage"
+             BackgroundColor="#80000000"
+             Shell.NavBarIsVisible="False">
+
+    <Grid>
+        <!-- Overlay -->
+        <BoxView Color="Transparent">
+            <BoxView.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnOverlayTapped"/>
+            </BoxView.GestureRecognizers>
+        </BoxView>
+
+        <!-- Modal -->
+        <Border x:Name="ModalContainer"
+                StrokeShape="RoundRectangle 28,28,0,0"
+                BackgroundColor="{AppThemeBinding Light=White, Dark=#1F2937}"
+                VerticalOptions="End"
+                TranslationY="900"
+                StrokeThickness="0">
+
+            <ScrollView>
+                <VerticalStackLayout Padding="20" Spacing="16">
+
+                    <!-- Handle -->
+                    <Border StrokeShape="RoundRectangle 10"
+                            BackgroundColor="#D1D5DB"
+                            WidthRequest="60"
+                            HeightRequest="6"
+                            HorizontalOptions="Center"
+                            StrokeThickness="0"/>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="Create New Post"
+                               FontSize="24"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+
+                        <Button Grid.Column="1"
+                                Text="Close"
+                                Clicked="OnCloseClicked"
+                                BackgroundColor="#EF4444"
+                                TextColor="White"
+                                CornerRadius="16"
+                                Padding="12,6"/>
+                    </Grid>
+
+                    <Border BackgroundColor="{AppThemeBinding Light=#F9FAFB, Dark=#111827}"
+                            StrokeShape="RoundRectangle 22"
+                            StrokeThickness="0"
+                            Padding="16">
+                        <VerticalStackLayout Spacing="14">
+
+                            <Label Text="Post Title"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                            <Entry x:Name="TitleEntry"
+                                   Placeholder="Enter post title" />
+
+                            <Label Text="Post Content"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                            <Entry x:Name="ContentEntry"
+                                   Placeholder="Enter post content" />
+
+                            <Label Text="Date and Time (Auto)"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                            <Label x:Name="DateTimeLabel"
+                                   TextColor="{AppThemeBinding Light=#6B7280, Dark=#D1D5DB}"/>
+
+                            <Label Text="Post Visibility"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                            <Grid ColumnDefinitions="*,Auto">
+                                <Label Text="Public Post"
+                                       VerticalOptions="Center"
+                                       TextColor="{AppThemeBinding Light=#374151, Dark=#E5E7EB}"/>
+                                <Switch Grid.Column="1"
+                                        x:Name="VisibilitySwitch"
+                                        IsToggled="True"/>
+                            </Grid>
+
+                            <Label Text="Post Image (Optional)"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#111827, Dark=White}"/>
+                            <Button Text="Pick Image"
+                                    Clicked="OnPickImageClicked"
+                                    BackgroundColor="#EEF2FF"
+                                    TextColor="#4338CA"
+                                    CornerRadius="16"/>
+
+                            <Image x:Name="PreviewImage"
+                                   HeightRequest="180"
+                                   Aspect="AspectFill"
+                                   IsVisible="False"/>
+
+                            <Button Text="Add Post"
+                                    Clicked="OnAddPostClicked"
+                                    BackgroundColor="#4F46E5"
+                                    TextColor="White"
+                                    CornerRadius="18"
+                                    HeightRequest="48"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                </VerticalStackLayout>
+            </ScrollView>
+        </Border>
+    </Grid>
+</ContentPage>
